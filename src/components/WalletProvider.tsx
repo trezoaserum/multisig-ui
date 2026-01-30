@@ -6,10 +6,10 @@ import React, {
   useContext,
 } from "react";
 import { useSelector } from "react-redux";
-import { Connection, ConfirmOptions } from "@solana/web3.js";
+import { Connection, ConfirmOptions } from "@trezoa/web3.js";
 // @ts-ignore
-import Wallet from "@project-serum/sol-wallet-adapter";
-import { Program, Provider } from "@project-serum/anchor";
+import Wallet from "@trezoa-serum/trz-wallet-adapter";
+import { Program, Provider } from "@trezoa-serum/trezoaanchor";
 import { State as StoreState } from "../store/reducer";
 import MultisigIdl from "../idl";
 

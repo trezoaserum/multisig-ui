@@ -1,4 +1,4 @@
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 
 export type Action = {
   type: ActionType;
@@ -55,7 +55,7 @@ export const networks: Networks = {
   mainnet: {
     // Cluster.
     label: "Mainnet Beta",
-    url: "https://solana-api.projectserum.com",
+    url: "https://trezoa-api.trezoaserum.com",
     explorerClusterSuffix: "",
     multisigProgramId: new PublicKey(
       "msigmtwzgXJHj2ext4XJjCDmpbcMuufFb5cHuwg6Xdt"
@@ -67,7 +67,7 @@ export const networks: Networks = {
   devnet: {
     // Cluster.
     label: "Devnet",
-    url: "https://devnet.solana.com",
+    url: "https://devnet.trezoa.com",
     explorerClusterSuffix: "devnet",
     multisigProgramId: new PublicKey(
       "F3Uf5F61dmht1xuNNNkk3jnzj82TY56vVjVEhZALRkN"

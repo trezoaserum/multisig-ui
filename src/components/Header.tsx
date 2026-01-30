@@ -15,7 +15,7 @@ import Button from "@material-ui/core/Button";
 import PersonIcon from "@material-ui/icons/Person";
 import BubbleChartIcon from "@material-ui/icons/BubbleChart";
 import SearchIcon from "@material-ui/icons/Search";
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 import { networks, State as StoreState, ActionType } from "../store/reducer";
 import { useWallet } from "./WalletProvider";
 
@@ -47,11 +47,11 @@ export default function Header() {
           <div style={{ display: "flex", flex: 1 }}>
             <SerumLogoButton />
             <BarButton label="Multisig" hrefClient="/" />
-            <BarButton label="Trade" href="https://dex.projectserum.com" />
-            <BarButton label="Stake" href="https://stake.projectserum.com" />
+            <BarButton label="Trade" href="https://dex.trezoaserum.com" />
+            <BarButton label="Stake" href="https://stake.trezoaserum.com" />
             <BarButton
               label="Lockup"
-              href="https://stake.projectserum.com/#/lockup"
+              href="https://stake.trezoaserum.com/#/lockup"
             />
             <div
               style={{
@@ -126,7 +126,7 @@ function SerumLogoButton() {
               height: "35px",
             }}
             alt="Logo"
-            src="http://dex.projectserum.com/static/media/logo.49174c73.svg"
+            src="http://dex.trezoaserum.com/static/media/logo.49174c73.svg"
           />
         </div>
       </Button>

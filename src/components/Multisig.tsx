@@ -47,8 +47,8 @@ import {
   PublicKey,
   SYSVAR_RENT_PUBKEY,
   SYSVAR_CLOCK_PUBKEY,
-} from "@solana/web3.js";
-import * as anchor from "@project-serum/anchor";
+} from "@trezoa/web3.js";
+import * as trezoaanchor from "@trezoa-serum/trezoaanchor";
 import { useWallet } from "./WalletProvider";
 import { ViewTransactionOnExplorerButton } from "./Notification";
 import * as idl from "../utils/idl";
@@ -1371,7 +1371,7 @@ async function idlAddress(programId: PublicKey): Promise<PublicKey> {
 
 // Seed for generating the idlAddress.
 function seed(): string {
-  return "anchor:idl";
+  return "trezoaanchor:idl";
 }
 
 // The 

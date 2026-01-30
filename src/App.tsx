@@ -6,7 +6,7 @@ import { SnackbarProvider } from "notistack";
 import { MuiThemeProvider } from "@material-ui/core/styles";
 import CssBaseline from "@material-ui/core/CssBaseline";
 import { unstable_createMuiStrictModeTheme as createMuiTheme } from "@material-ui/core/styles";
-import { PublicKey } from "@solana/web3.js";
+import { PublicKey } from "@trezoa/web3.js";
 import { store } from "./store";
 import WalletProvider from "./components/WalletProvider";
 import Layout from "./components/Layout";
